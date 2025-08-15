@@ -1,0 +1,6 @@
+@Intellicore_Tech_HostAddress = http://localhost:5094
+
+GET {{Intellicore_Tech_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
